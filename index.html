@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tobias Nguyen · Data Analyst</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav>
+    <span class="nav-logo">TN_</span>
+    <ul class="nav-links">
+      <li><a href="#about">sobre mí</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">proyectos</a></li>
+      <li><a href="#contact">contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <p class="hero-tag">// Data Analyst & Programación</p>
+      <h1 class="hero-name">Tobias<br><span>Nguyen</span></h1>
+      <p class="hero-sub">
+        Estudiante de <strong>Tecnicatura Universitaria en Programación</strong> en la UTN · Buenos Aires.
+        Transformo datos en <strong>decisiones e insights</strong> usando Python, SQL y herramientas BI.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contact" class="btn btn-outline">Contactame</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="reveal">
+      <p class="section-label">// 01 — sobre mí</p>
+      <div class="section-divider"></div>
+      <h2 class="section-title">Quién soy</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Tengo <strong>20 años</strong> y estoy cursando la Tecnicatura Universitaria en Programación en la <strong>UTN de Pacheco</strong>, Buenos Aires.</p>
+        <p>Me apasiona el <strong>análisis de datos</strong>: limpiar datasets, encontrar patrones y construir visualizaciones que cuenten historias claras a partir de los números.</p>
+        <p>Trabajo con Python, SQL y herramientas BI para convertir datos crudos en <strong>insights accionables</strong>. Siempre aprendiendo, siempre explorando.</p>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <span class="stat-num">20</span>
+          <span class="stat-label">Años</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">UTN</span>
+          <span class="stat-label">Universidad</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">Data</span>
+          <span class="stat-label">Mi foco</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="repo-count">—</span>
+          <span class="stat-label">Repos públicos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="reveal">
+      <p class="section-label">// 02 — skills</p>
+      <div class="section-divider"></div>
+      <h2 class="section-title">Tecnologías</h2>
+    </div>
+    <div class="skills-container reveal">
+      <div class="skill-group">
+        <p class="skill-group-title">Lenguajes</p>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">C++</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-group-title">Análisis de datos</p>
+        <div class="skill-tags">
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">NumPy</span>
+          <span class="skill-tag">Matplotlib</span>
+          <span class="skill-tag">Seaborn</span>
+          <span class="skill-tag">Jupyter</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-group-title">BI & Visualización</p>
+        <div class="skill-tags">
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Excel avanzado</span>
+          <span class="skill-tag">Google Looker Studio</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-group-title">Bases de datos & Herramientas</p>
+        <div class="skill-tags">
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">VS Code</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="reveal">
+      <p class="section-label">// 03 — proyectos</p>
+      <div class="section-divider"></div>
+      <h2 class="section-title">GitHub</h2>
+    </div>
+    <div class="projects-grid reveal" id="projects-grid">
+      <div class="projects-loading">
+        <span class="loading-dots">Cargando repos desde GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="reveal">
+      <p class="section-label">// 04 — contacto</p>
+      <div class="section-divider"></div>
+      <h2 class="section-title">Hablemos</h2>
+    </div>
+    <div class="contact-inner reveal">
+      <p class="contact-intro">
+        Estoy abierto a oportunidades, colaboraciones o simplemente charlar sobre datos. ¡No dudes en escribirme!
+      </p>
+      <div class="contact-links">
+        <a href="https://github.com/HainZukk" target="_blank" class="contact-item">
+          <span class="contact-icon">⌥</span>
+          <div class="contact-detail">
+            <div class="contact-type">GitHub</div>
+            <div class="contact-value">github.com/HainZukk</div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="mailto:tu@email.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          <div class="contact-detail">
+            <div class="contact-type">Email</div>
+            <div class="contact-value">dinoliu570@email.com</div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://linkedin.com/in/" target="_blank" class="contact-item">
+          <span class="contact-icon">in</span>
+          <div class="contact-detail">
+            <div class="contact-type">LinkedIn</div>
+            <div class="contact-value">Tobias Nguyen</div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Tobias Nguyen</p>
+    <p>Hecho con HTML · CSS · JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
